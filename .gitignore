@@ -1,0 +1,8 @@
+*.class
+experiments_data.txt
+experiment_summary.csv
+daily_observations.csv
+.vscode/
+.idea/
+*.iml
+out/
